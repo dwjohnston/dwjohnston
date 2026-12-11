@@ -10,7 +10,7 @@ Most of the repos here are bug repros and interview code challenges, and a few a
 
 [thunderjar](https://dwjohnston.github.io/thunderjar/) - An coding harness eval framework
 
-[catwalk](https://dwjohnston.github.io/catwalk/) - A revise in place conversation editor. 
+[catwalk](https://dwjohnston.github.io/catwalk/) - A revise-in-place conversation editor. 
 
 
 ### A little about me 
